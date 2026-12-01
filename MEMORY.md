@@ -16,6 +16,7 @@
 - ~~Calibración de /triage: 3/3 fallos sembrados con la categoría correcta (1 corrida cada uno, dentro del diseño; detalle en docs/rca/).~~ Superada por la medición ciega de FAULT-04 a 09.
 - `/repair SELECTOR_DESFASADO` en `main`: propone un unified diff solo en `pages/*.page.ts`, con el localizador respaldado por `pageSnapshot` o el MCP; la persona lo aplica (HitL).
 - Demo de `/repair` con FAULT-05 de punta a punta (2026-11-21): diff a `getByRole('button', { name: 'Continue Shopping' })`, `git apply --check` OK, `chromium-05` y `test:all` en verde. Vive solo en la rama local `demo/repair-fault-05` (commits c9ec9e7 y ca7b8fc, nota en docs/rca/repair-demo-fault-05.md); no se fusiona para que FAULT-05 siga fallando. No es medición: FAULT-05 ya estaba en la muestra.
+- Demos 3 y 4 ensayadas; guiones en docs/demos/
 - Claude Code integrado (commits 58e3905..60f8fc8): `CLAUDE.md` importa AGENTS.md y MEMORY.md, MCP, modo plan y hook `guard-assertions`.
 
 ## Decisiones clave
